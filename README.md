@@ -1,16 +1,22 @@
-## Hi there 👋
+# Gabriel Luelli
 
-<!--
-**GabrielLuelli/GabrielLuelli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**garage/officina mindset.**  
+I take messy ideas → structure → working systems.
 
-Here are some ideas to get you started:
+## What I’m into
+- AI / Python / ML fundamentals
+- Systems thinking (loops, feedback, constraints)
+- Home-lab + local tools
+- Math when it becomes *useful*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I’m building
+- **GL.system** — a personal framework to turn ideas into execution
+- **AI-communication binder** — clear, structured ways to work with AI
+- Notes, experiments, templates: everything gets documented
+
+## Current focus
+- Build strong foundations (Python → ML → projects)
+- Ship small, real outputs weekly
+
+---
+If you’re here for the projects: check the pinned repos 👇
