@@ -13,6 +13,11 @@ I take messy ideas → structure → working systems.
 - **GL.system** — a personal framework to turn ideas into execution
 - **AI-communication binder** — clear, structured ways to work with AI
 - Notes, experiments, templates: everything gets documented
+- BT is a **deterministic, modular control layer** for one or more AI agents.
+bt observes **telemetry**, estimates a system state, switches **operational regimes** (mode switching),
+and applies **constraints / gates** to increase **coherence, stability, and work output**.
+
+This repository is the **BT-first** entrypoint of the GL ecosystem
 
 ## Current focus
 - Build strong foundations (Python → ML → projects)
